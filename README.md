@@ -1,16 +1,21 @@
-# chatbot_app
+# Flutter AI chatbot
 
-A new Flutter project.
+A mobile chat app built with Flutter. After logging in, the user chats with an assistant powered by the OpenAI API.
 
-## Getting Started
+## Screens
 
-This project is a starting point for a Flutter application.
+- Login page
+- Chat page: messages list and input, each message is sent to the OpenAI chat API over HTTP
 
-A few resources to get you started if this is your first Flutter project:
+## Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter, Dart, http package, OpenAI API.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+Set your own OpenAI API key before running.
